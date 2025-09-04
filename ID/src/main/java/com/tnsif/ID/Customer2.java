@@ -1,28 +1,43 @@
+// Customer2.java
 package com.tnsif.ID;
 
 import org.springframework.stereotype.Component;
 
 @Component
 public class Customer2 {
-	private int id;
-	private String cname;
-	public int getId() {
-		return id;
-	}
-	public void setId(int id) {
-		this.id = id;
-	}
-	public String getCname() {
-		return cname;
-	}
-	public void setCname(String cname) {
-		this.cname = cname;
-	}
-	public void show()
-	{
-		System.out.println("Customer2 obj printed");
-	}
+    private int cid;
+    private String name;
+    private String city;
+
+    public Customer2() {  // default constructor
+        System.out.println("Customer2 class object has been created..");
+    }
+
+    public void order() {
+        System.out.println("Customer2 ordering the product..");
+    }
+
+    public int getCid() {
+        return cid;
+    }
+
+    public void setCid(int cid) {
+        this.cid = cid;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getCity() {
+        return city;
+    }
+
+    public void setCity(String city) {
+        this.city = city;
+    }
 }
-
-
-
